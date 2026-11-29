@@ -1,92 +1,148 @@
-// ===================================
-// 1. DARK / LIGHT MODE
-// ===================================
 
-// Select theme button
-let themeButton = document.querySelector("#theme-toggle");
-
-// Check saved theme
-if (localStorage.getItem("theme") === "dark") {
-    document.body.classList.add("dark-mode");
-    themeButton.textContent = "☀️";
-    themeButton.setAttribute("aria-label", "Switch to light mode");
-}
-// Button click event
-themeButton.addEventListener("click", function () {
-
-    document.body.classList.toggle("dark-mode");
-
-    if (document.body.classList.contains("dark-mode")) {
-
-        themeButton.textContent = "☀️";
-        themeButton.setAttribute("aria-label", "Switch to light mode");
-        localStorage.setItem("theme", "dark");
-
-    } else {
-          themeButton.textContent = "🌙";
-        themeButton.setAttribute("aria-label", "Switch to dark mode");
-        localStorage.setItem("theme", "light");
-    }
-
-});
-
-
-// ===================================
-// 2. TYPING TEXT ANIMATION
-// ===================================
-
-// Developer roles
-let roles = [
-    "Frontend Developer",
-    "Java Developer",
-    "Web Developer",
-    "Java Full Stack Trainee"
+// Coffee Products
+const products = [
+    { id: 1, name: "Classic Espresso", price: 120 },
+    { id: 2, name: "Cappuccino", price: 180 },
+    { id: 3, name: "Cafe Latte", price: 170 },
+    { id: 4, name: "Chocolate Mocha", price: 200 },
+    { id: 5, name: "Cold Coffee", price: 190 },
+    { id: 6, name: "Cold Brew", price: 180 },
+    { id: 7, name: "Vanilla Latte", price: 210 },
+    { id: 8, name: "Arabica Beans", price: 350 }
 ];
 
-// Select typing element
-let typingText = document.querySelector("#typing-text");
-
-// Variables
-let roleIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-
-// Typing animation
-setInterval(function () {
-     let currentRole = roles[roleIndex];
-
-    if (!isDeleting) {
-
-        // Type characters
-        charIndex++;
-
-        typingText.textContent =
-            currentRole.substring(0, charIndex);
+// Empty Cart Array
+let cart = [];
 
 
-             // Start deleting
-        if (charIndex === currentRole.length) {
-            isDeleting = true;
-        }
+// Add to Cart Function
+function addToCart(id) {
+
+    const product = products.find(item => item.id === id);
+
+    const existingItem = cart.find(item => item.id === id);
+
+    if (existingItem) {
+
+        existingItem.quantity++;
 
     } else {
 
-        // Delete characters
-        charIndex--;
+        cart.push({
+            ...product,
+            quantity: 1
+        });
 
-        typingText.textContent =
-            currentRole.substring(0, charIndex);
-               // Move to next role
-        if (charIndex === 0) {
-
-            isDeleting = false;
-            roleIndex++;
-
-            // Restart the roles
-            if (roleIndex === roles.length) {
-                roleIndex = 0;
-            }
-        }
     }
 
-}, 150);
+    updateCart();
+
+}
+
+
+// Display Cart
+function updateCart() {
+
+    const cartItems = document.getElementById("cart-items");
+
+    const cartTotal = document.getElementById("cart-total");
+
+    const cartCount = document.getElementById("cart-count");
+
+    cartItems.innerHTML = "";
+
+    let total = 0;
+    let count = 0;
+
+
+    if (cart.length === 0) {
+
+        cartItems.innerHTML = '<p class="empty-cart">Your cart is empty!</p>';
+
+    }
+
+
+    cart.forEach(item => {
+
+        total += item.price * item.quantity;
+
+        count += item.quantity;
+
+        cartItems.innerHTML += `
+
+            <div class="cart-item">
+
+                <h3>${item.name}</h3>
+
+                <p>Price: ₹${item.price}</p>
+
+                <div class="quantity">
+
+                    <button onclick="decreaseQuantity(${item.id})">−</button>
+
+                    <span>${item.quantity}</span>
+
+                    <button onclick="increaseQuantity(${item.id})">+</button>
+
+                </div>
+
+                <p>Subtotal: ₹${item.price * item.quantity}</p>
+
+                <button onclick="removeItem(${item.id})">
+                    Remove
+                </button>
+
+            </div>
+
+        `;
+
+    });
+
+
+    cartTotal.innerText = total;
+
+    cartCount.innerText = count;
+
+}
+
+
+// Increase Quantity
+function increaseQuantity(id) {
+
+    const item = cart.find(product => product.id === id);
+
+    item.quantity++;
+
+    updateCart();
+
+}
+
+
+// Decrease Quantity
+function decreaseQuantity(id) {
+
+    const item = cart.find(product => product.id === id);
+
+    item.quantity--;
+
+    if (item.quantity === 0) {
+
+        removeItem(id);
+
+    } else {
+
+        updateCart();
+
+    }
+
+}
+
+
+// Remove Product
+function removeItem(id) {
+
+    cart = cart.filter(item => item.id !== id);
+
+    updateCart();
+
+}

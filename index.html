@@ -4,293 +4,256 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portfolio</title>
+    <title>e-commerce</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-    <!-- home Section -->
+    <!-- header section  -->
     <header>
-        <nav class="navbar" aria-label="Primary Navigation">
-            <h2 class="logo">Anugraha.</h2>
+        <nav class="navbar">
+            <h2 class="logo">Cafe.</h2>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#products">product</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-           <button id="theme-toggle" class="theme-toggle"> 🌙
-           </button> 
+            <a href="#cart" class="cart-link" style="color: #D8B894;"> 🛒 Cart (<span id="cart-count">0</span>)</a>
         </nav>
+
     </header>
-    <section id="home" class="home">
-        <div class="home-content">
-        <h3>Hello, I'm</h3>
-        <h1>C.Anugraha</h1>
-        <h2 class="typing-heading">
-    I'm an <span id="typing-text"></span>
-</h2>
-        <p>
-            I enjoy building clean, responsive and
-            user-friendly websites. I'm passionate
-            about web development, problem-solving
-            and learning new technologies.
+    <!-- Home section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>The Daily<br>Grind</h1>
 
-        </p>
+            <p>Handcrafted Espresso<br>
+                & Fresh Brews</p>
 
-        <a href="#projects">View My Projects</a>
-        <a href="#contact">Contact Me</a>
-    </div>
-        <div class="home-image" >
-        <div class="profile-circle">
-            <img src="./sample/Modern Saree Portfolio Portrait.png" alt="My Profile">
+            <div class="hero-buttons">
+                <a href="#products" class="order-btn">
+                    ORDER ONLINE
+                </a>
+                <a href="#products" class="menu-btn">
+                    VIEW MENU
+                </a>
+            </div>
+
         </div>
-    </div>
+
+        <!-- Right Image -->
+        <div class="hero-image">
+            <img src="./pics/AdobeStock_908767446.webp" alt="Barista making coffee">
+        </div>
     </section>
 
-
-    
-
+    </section>
     <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I'm an MCA graduate and an aspiring Full Stack Developer, currently undergoing Java Full Stack training at
-            Credo Systemz.
-            I'm passionate about technology, eager to learn new skills, and enjoy building practical applications while
-            continuously improving my development skills.
-
-        </p>
-    </section>
-
-    <!-- skills -->
-    <section class="tech-stack" id="skills" >
-        <div class="section-heading">
-            <p>WHAT I KNOW & WHAT'S NEXT</p>
-            <h2>My Tech Stack</h2>
-            <span>Learning, building and growing as a developer.</span>
+    <section id="about" class="about">
+        <div class="about-image">
+            <img src="./pics/cafe.jpg" alt="Freshly brewed coffee">
         </div>
+        <div class="about-content">
 
-        <div class="skills-container">
+            <span class="about-label">OUR STORY</span>
 
-            <!-- Completed Skills -->
-            <div class="skill-card">
-                <div class="card-heading">
-                    <span class="status completed">✓ Completed</span>
-                </div>
+            <h2>More Than Just Coffee</h2>
 
-                <h3>Frontend Basics</h3>
-
-                <div class="tech-grid">
-                    <div class="tech-item html">HTML</div>
-                    <div class="tech-item css">CSS</div>
-                    <div class="tech-item bootstrap">Bootstrap</div>
-                    <div class="tech-item javascript">JavaScript</div>
-                </div>
-            </div>
-
-            <!-- Currently Learning -->
-            <div class="skill-card">
-                <div class="card-heading">
-                    <span class="status learning">● Learning</span>
-                </div>
-
-                <h3>Backend Development</h3>
-
-                <div class="learning-item">
-                    <h2>Java</h2>
-                    <p>Currently learning</p>
-                </div>
-
-                <p class="description">
-                    Building programming fundamentals.
-                </p>
-            </div>
-
-            <!-- Coming Next -->
-            <div class="skill-card next-card">
-                <div class="card-heading">
-                    <span class="status upcoming">Coming Next</span>
-                </div>
-
-                <h3>Frontend Framework</h3>
-
-                <div class="learning-item react">
-                    <h2>⚛ React</h2>
-                    <p>Next technology on my learning journey</p>
-                </div>
-            </div>
-
-        </div>
-
-        <p class="bottom-text">
-            Always learning. Always building. Always growing.
-        </p>
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section class="projects-section" id="projects">
-
-        <div class="projects-heading">
-            <p>SOME OF MY RECENT WORK</p>
-            <h2>Featured Projects</h2>
-            <span>A collection of projects I've built while learning web development.</span>
-        </div>
-
-        <div class="projects-container">
-
-            <!-- Project 1 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    <img src="./sample/a-bouquet-of-red-and-yellow-tulips-on-a-white-background-photo.jpeg" alt="Flower Shop Website">
-                    <span class="project-number">01</span>
-                </div>
-
-                <div class="project-content">
-                    <h3>Flower Shop Website</h3>
-
-                    <p>
-                        A responsive flower shop website showcasing beautiful
-                        floral collections with an attractive shopping layout.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>Bootstrap</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://github.com/Anucode-25/project" target="_blank">GitHub ↗</a>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    <img src="./sample/Vibrant Solar System Panorama.png" alt="Solar System Project">
-                    <span class="project-number">02</span>
-                </div>
-
-                <div class="project-content">
-                    <h3>Solar System Project</h3>
-
-                    <p>
-                        An educational web project presenting the planets
-                        and interesting information about our solar system.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://github.com/Anucode-25/front-end-/blob/main/taskfolder(html)/Task-1.html" target="_blank">GitHub ↗</a>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    <img src="./sample/Screenshot 2026-11-27 225854.png" alt="Job Application Form">
-                    <span class="project-number">03</span>
-                </div>
-
-                <div class="project-content">
-                    <h3>Job Application Form</h3>
-
-                    <p>
-                        A user-friendly job application form designed to
-                        collect applicant details through structured fields.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://github.com/Anucode-25/front-end-/blob/main/job.html" target="_blank">GitHub ↗</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- Contact section -->
-
-    <section class="contact-section" id="contact">
-
-        <div class="contact-heading">
-            <p>LET'S CONNECT</p>
-            <h2>Get In Touch</h2>
-            <span>Have an opportunity or a project idea?
-                I'd love to hear from you!</span>
-        </div>
-
-        <div class="contact-container">
-
-            <div class="contact-card">
-                <h3>📧 Email</h3>
-                <p>Send me an email</p>
-                <a href="mailto:anugraha123@gmail.com">Contact ↗</a>
-            </div>
-
-            <div class="contact-card">
-                <h3>💼 LinkedIn</h3>
-                <p>Connect with me</p>
-                <a href="https://www.linkedin.com/in/anu-graha-6b92482b2/" target="_blank">Visit ↗</a>
-            </div>
-
-            <div class="contact-card">
-                <h3>💻 GitHub</h3>
-                <p>Explore my work</p>
-                <a href="https://github.com/" target="_blank">Visit ↗</a>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <footer class="creative-footer" >
-
-        <div class="footer-content" >
-
-            <p class="footer-label">THE JOURNEY CONTINUES</p>
-
-            <h2>Thanks for scrolling!</h2>
-
-            <h3>Let's build something amazing.</h3>
-
-            <p class="footer-description">
-                Always learning. Always creating. Always growing.
+            <p>
+                At Cafe., we believe coffee is more than just a drink –
+                it's a moment of happiness.
+                From carefully selected coffee beans to freshly brewed
+                cups, we bring you rich flavours and unforgettable
+                experiences.
+            </p>
+            <p>
+                Every cup is made with passion, quality and love.
+                Discover your perfect coffee moment with us!
             </p>
 
-            <div class="footer-social" >
-                <a href="https://github.com/" target="_blank">💻GitHub</a>
-                <a href="https://www.linkedin.com/in/anu-graha-6b92482b2/" target="_blank">🔗LinkedIn</a>
-                <a href="mailto:anugraha123@gmail.com">✉️Email</a>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2026 Anu Graha. Made with ♥</p>
-            </div>
+            <a href="#products" class="about-btn">
+                EXPLORE OUR COFFEE
+            </a>
 
         </div>
+    </section>
+    
+    <!-- Product Section -->
+    <!-- Coffee Collection Section -->
+<section id="products" class="products">
 
-    </footer>
+    <div class="products-heading">
+        <span>OUR MENU</span>
+        <h2>Our Coffee Collection</h2>
+        <p>Every cup has a story. Find your favourite blend.</p>
+    </div>
+     <div class="product-container">
 
+        <!-- Product 1 -->
+        <div class="product-card">
+            <img src="./pics/expresso.jpg" alt="Espresso">
+            <div class="product-info">
+                <h3>Classic Espresso</h3>
+                <p>Rich, bold and perfectly brewed.</p>
+                <div class="product-bottom">
+                    <span>₹120</span>
+                    <button onclick="addToCart(1)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <!-- Product 2 -->
+        <div class="product-card">
+            <img src="./pics/cappuccino.jpg" alt="Cappuccino">
+            <div class="product-info">
+                <h3>Cappuccino</h3>
+                <p>Smooth coffee with creamy foam.</p>
+                <div class="product-bottom">
+                    <span>₹180</span>
+                    <button onclick="addToCart(2)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <!-- Product 3 -->
+        <div class="product-card">
+            <img src="./pics/cafelatte.jpg" alt="Cafe Latte">
+            <div class="product-info">
+                <h3>Cafe Latte</h3>
+                <p>Silky milk meets rich espresso.</p>
+                <div class="product-bottom">
+                    <span>₹170</span>
+                    <button onclick="addToCart(3)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
 
-<script src="./script.js"></script>
+        <!-- Product 4 -->
+        <div class="product-card">
+            <img src="./pics/mocha.jpg" alt="Mocha">
+            <div class="product-info">
+                <h3>Chocolate Mocha</h3>
+                <p>A delicious blend of coffee and chocolate.</p>
+                <div class="product-bottom">
+                    <span>₹200</span>
+                    <button onclick="addToCart(4)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Product 5 -->
+        <div class="product-card">
+            <img src="./pics/coldcoffee.jpg" alt="Cold Coffee">
+            <div class="product-info">
+                <h3>Classic Cold Coffee</h3>
+                <p>Chilled, creamy and refreshing.</p>
+                <div class="product-bottom">
+                    <span>₹190</span>
+                    <button onclick="addToCart(5)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <!-- Product 6 -->
+        <div class="product-card">
+            <img src="./pics/coldbrew.jpg" alt="Cold Brew">
+            <div class="product-info">
+                <h3>Cold Brew</h3>
+                <p>Slow brewed for a smooth taste.</p>
+                <div class="product-bottom">
+                    <span>₹180</span>
+                    <button onclick="addToCart(6)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <!-- Product 7 -->
+        <div class="product-card">
+            <img src="./pics/vanillalatte.jpg" alt="Vanilla Latte">
+            <div class="product-info">
+                <h3>Vanilla Latte</h3>
+                <p>Sweet vanilla with creamy coffee.</p>
+                <div class="product-bottom">
+                    <span>₹210</span>
+                    <button onclick="addToCart(7)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <!-- Product 8 -->
+        <div class="product-card">
+            <img src="./pics/coffebean.jpg" alt="Arabica Beans">
+            <div class="product-info">
+                <h3>Arabica Beans</h3>
+                <p>Premium beans with a rich aroma.</p>
+                <div class="product-bottom">
+                    <span>₹350</span>
+                    <button onclick="addToCart(8)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section> 
+<!-- Shopping Cart Section -->
+<section id="cart" class="cart">
+
+    <div class="cart-heading">
+        <span>YOUR ORDER</span>
+        <h2>My Shopping Cart 🛒</h2>
+    </div>
+
+    <div id="cart-items">
+        <p class="empty-cart">Your cart is empty!</p>
+    </div>
+
+    <div class="cart-summary">
+        <h3>Total Amount: ₹<span id="cart-total">0</span></h3>
+
+        <button class="checkout-btn">
+            Proceed to Checkout
+        </button>
+    </div>
+
+</section>
+<!-- Contact Section -->
+<section id="contact" class="contact">
+
+    <span>GET IN TOUCH</span>
+
+    <h2>Let's Connect Over Coffee ☕</h2>
+
+    <p>Have a question or want to know more about our coffee?</p>
+
+    <a href="mailto:hello@cafe.com" class="contact-btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- Footer Section -->
+<footer class="footer">
+
+    <h2>Cafe.</h2>
+
+    <p>Freshly brewed happiness in every cup.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="mailto:hello@cafe.com">Email</a>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Cafe. All Rights Reserved.</p>
+    </div>
+
+</footer>
+    <script src="./script.js"></script>
 </body>
 
 </html>
